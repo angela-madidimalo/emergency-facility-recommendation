@@ -51,8 +51,6 @@ The project uses geographic information from:
 - OpenStreetMap / Geofabrik (road network data).
 - GeoNames (geographic place-name data).
 
-Please refer to the original data providers for licensing and attribution requirements.
-
 ## Limitations
 
 This is an academic prototype, not a live emergency dispatch system.
