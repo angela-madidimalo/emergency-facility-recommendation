@@ -8,6 +8,9 @@ This project explores how geospatial analysis and machine learning can support e
 
 The prototype uses geographic data, road network information and machine learning models to explore emergency priority classification, estimated response times and facility recommendations.
 
+## Project Report
+[Read the Portfolio Project Report](docs/Portfolio_Project_Report.pdf)
+
 ## Project Objectives
 
 - Identify nearby healthcare facilities using geographic data.
